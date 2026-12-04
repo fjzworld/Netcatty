@@ -3,7 +3,7 @@
   "description": "Netcatty is a modern SSH manager and terminal app with host grouping, SFTP, keychain, port forwarding, and a rich UI.",
   "homepage": "https://github.com/binaricat/Netcatty",
   "private": true,
-  "version": "1.2.0-fjz.1",
+  "version": "1.2.2-fjz.1",
   "type": "module",
   "workspaces": [
     "packages/*",
